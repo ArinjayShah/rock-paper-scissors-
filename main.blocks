@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_gesture_event" id="q_~.Z#QKa$!4LAw^;_;=" x="0" y="0"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="controls_if" id="J#%iy#NZA.A9mImo7_/k"><mutation elseif="1" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="!I#p;3Kvb[nFXt|{7#$;" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">TRUE</field></shadow><block type="logic_random" id="(HGPkGcyC9*?cVr[M0r?"></block></value><statement name="DO0"><block type="device_show_leds" id="ur_M(9-5D$+Rx{81i$^("><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="5=K/$bq/n`TvkGT,0PV7"><field name="BOOL">FALSE</field></shadow></value><statement name="DO1"><block type="device_show_leds" id="WruTs-{t^OzVA)FLS{+t"><field name="LEDS">`
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . # # # .
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="yCqgHz--djj7|gTdMM)$"><field name="LEDS">`
+        . . . # . 
+        . . # . . 
+        . # # . . 
+        # . # . . 
+        . . # . .
+        `</field></block></statement></block></statement></block></xml>
